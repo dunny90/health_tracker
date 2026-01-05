@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Tracker</title>
+    <link rel="stylesheet" type="text/css" href="../css/normalize.css">
+    <link rel="stylesheet" type="text/css" href="../css/style.css">
+</head>
+<body onload="loadWeightData()">
+    <header>
+        <h1>Health Tracker</h1>
+    </header>
+    <main>
+        <section id="input-section">
+            <h2>Log Your Weight Data</h2>
+            <form id="weight-form" onsubmit="addWeightEntry()">
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" required> <br> <br>
+                <label for="time">Time:</label>
+                <input type="time" id="time" name="time" required> <br> <br>
+                <label for="weight">Weight:</label>
+                <input type="number" id="weight" name="weight" step="0.1"> <br> <br>
+                <label for="unit">Unit:</label>
+                <select id="unit" name="unit" required> <br> <br>
+                    <option value="kg">kg</option>
+                    <option value="lbs">lbs</option>
+                    <option value="st">st</option>
+                </select> <br> <br>
+                <label for="body_fat">Body Fat (%):</label>
+                <input type="number" id="body_fat" name="body_fat" step="0.1"> <br> <br>
+                <label for="body_water">Body Water (%):</label>
+                <input type="number" id="body_water" name="body_water" step="0.1"> <br> <br>
+                <label for="bone_mass">Bone Mass (%):</label>
+                <input type="number" id="bone_mass" name="bone_mass" step="0.1"> <br> <br>
+                <button type="submit">Add Entry</button>
+            </form>
+        </section>
+        <section id="data-section">
+            <h2>Weight Data</h2>
+            <table id="weight-data-table">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Time</th>
+                        <th>Weight</th>
+                        <th>Unit</th>
+                        <th>Body Fat (%)</th>
+                        <th>Body Water (%)</th>
+                        <th>Bone Mass (%)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Data entries will be added here -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <script src="../js/script.js"></script>
+</body>
+</html>
